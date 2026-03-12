@@ -1,0 +1,21 @@
+═══════════════════════════════════════════════════
+  Phase 3 — Lua CAS  (atomic release)
+  Worker ID : worker-9580-7368
+  PID       : 9580
+═══════════════════════════════════════════════════
+  Waiting 36ms jitter before starting...
+  Checking for stale lock... none.
+
+  [worker-9580-7368] Attempting to acquire lock 'lock:daily_invoice_job'...
+  [worker-9580-7368] ✅  Lock acquired (TTL=15s). Processing...
+
+  [worker-9580-7368] 🚀 Starting invoice processing...
+  [worker-9580-7368]   💸  Invoice #101  Acme Corp             $299.99  → CHARGED
+  [worker-9580-7368]   💸  Invoice #102  Globex Industries     $1500.00  → CHARGED
+  [worker-9580-7368]   💸  Invoice #103  Initech               $87.50  → CHARGED
+  [worker-9580-7368]   💸  Invoice #104  Umbrella Ltd          $4200.00  → CHARGED
+  [worker-9580-7368]   💸  Invoice #105  Hooli                 $350.00  → CHARGED
+  [worker-9580-7368] ✅  All 5 invoices processed.
+
+  [worker-9580-7368] Releasing lock atomically (Lua check-and-delete)...
+  [worker-9580-7368] 🔓  Lock released (Lua confirmed ownership — DEL executed).

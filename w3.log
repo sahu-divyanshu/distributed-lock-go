@@ -1,0 +1,10 @@
+═══════════════════════════════════════════════════
+  Phase 3 — Lua CAS  (atomic release)
+  Worker ID : worker-9581-5608
+  PID       : 9581
+═══════════════════════════════════════════════════
+  Waiting 173ms jitter before starting...
+  Checking for stale lock... found (TTL=15s remaining). Waiting for it to expire or be released.
+
+  [worker-9581-5608] Attempting to acquire lock 'lock:daily_invoice_job'...
+  [worker-9581-5608] 🔒  Lock held by [worker-9580-7368] — aborting.
